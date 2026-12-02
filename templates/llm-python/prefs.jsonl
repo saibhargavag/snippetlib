@@ -1,0 +1,1 @@
+{"input":{"messages":[{"role":"user","content":"Why did my deploy fail?"}]},"preferred_output":[{"role":"assistant","content":"The image tag api:4512 does not exist in ACR. Re-run the build stage."}],"non_preferred_output":[{"role":"assistant","content":"Deployments can fail for many reasons."}]}

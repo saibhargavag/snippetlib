@@ -1,0 +1,12 @@
+# ===== PASTE / MERGE THE SNIPPET'S COMPOSE SERVICES HERE =====
+services:
+  api:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      APP_ENV: local
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/healthz')"]
+      interval: 10s
+      retries: 3
+# ===== END SNIPPET =====

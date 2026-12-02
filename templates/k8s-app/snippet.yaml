@@ -1,0 +1,8 @@
+# ===== PASTE THE SNIPPET'S MANIFEST HERE (replace the placeholder below) =====
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: snippet-placeholder
+data:
+  note: "Replace this object with the snippet's manifest."
+# ===== END SNIPPET =====

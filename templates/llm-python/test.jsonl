@@ -1,0 +1,2 @@
+{"messages":[{"role":"system","content":"Classify the pipeline failure. Reply with one label: infra, auth, test, code, config."},{"role":"user","content":"SyntaxError: invalid syntax (app.py, line 14)"},{"role":"assistant","content":"code"}]}
+{"messages":[{"role":"system","content":"Classify the pipeline failure. Reply with one label: infra, auth, test, code, config."},{"role":"user","content":"Missing required parameter 'location' in parameters file"},{"role":"assistant","content":"config"}]}

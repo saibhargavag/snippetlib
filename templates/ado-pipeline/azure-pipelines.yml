@@ -1,0 +1,24 @@
+trigger:
+  branches: { include: [main] }
+
+pool:
+  vmImage: ubuntu-latest
+
+variables:
+  pythonVersion: '3.12'
+  # ===== PASTE SNIPPET VARIABLES BELOW =====
+
+  # ===== END SNIPPET =====
+
+stages:
+  - stage: Build
+    jobs:
+      - job: test
+        steps:
+          - template: templates/python-test-steps.yml
+            parameters:
+              pythonVersion: $(pythonVersion)
+
+  # ===== PASTE SNIPPET STAGES BELOW =====
+
+  # ===== END SNIPPET =====

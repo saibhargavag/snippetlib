@@ -1,0 +1,4 @@
+azure-identity>=1.17
+azure-storage-blob>=12.20
+azure-keyvault-secrets>=4.8
+python-dotenv>=1.0

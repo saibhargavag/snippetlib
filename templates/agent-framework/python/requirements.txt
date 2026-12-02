@@ -1,0 +1,3 @@
+agent-framework
+azure-identity>=1.17
+python-dotenv>=1.0
